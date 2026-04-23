@@ -1,0 +1,13 @@
+{
+  "DocVersion": "1.0.0",
+  "StudioMinVersion": "2025.04.0",
+  "SolutionId": "f3dc150b-f735-42c3-89e7-08dea057439d",
+  "Projects": [
+    {
+      "Type": "Agent",
+      "ProjectRelativePath": "Agent/project.uiproj",
+      "Id": "c0ed3d77-c3b6-42ef-a424-2411a3d185f3"
+    }
+  ],
+  "AutomationHubIdeaUrl": null
+}
